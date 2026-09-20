@@ -49,6 +49,7 @@ in
     cliphist
     wl-clip-persist
     phinger-cursors
+    audacity
     tree
     stow
     pavucontrol
@@ -78,6 +79,7 @@ in
     eza
     bat
     ripgrep
+    google-chrome
     alacritty
     starship
     zoxide
@@ -86,9 +88,6 @@ in
     rustc
     cargo
     gcc
-    osu-lazer-bin
-    chromium-bsu
-    sgt-puzzles
     supertuxkart
     swaybg
     obs-studio
@@ -111,7 +110,6 @@ in
     obs-cmd
     swaylock
     swayidle
-    ungoogled-chromium
     libnotify
     obsidian
     foliate
@@ -138,6 +136,11 @@ in
     fuchsia-cursor
     google-cursor
     nautilus
+    brave
+    onlyoffice-desktopeditors
+    corefonts
+  vista-fonts
+  libreoffice
 
     # --- CUSTOM SCRIPTS (LIVE EDITING ENABLED) ---
     (writeShellScriptBin "auto-consume" ''
