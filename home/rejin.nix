@@ -111,7 +111,6 @@ in
     foliate
     jq
     libmtp
-    mtpfs
     usbutils
     gnome.gvfs
     ntfs3g
