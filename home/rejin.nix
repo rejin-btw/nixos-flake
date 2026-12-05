@@ -49,11 +49,9 @@ in
     cliphist
     wl-clip-persist
     phinger-cursors
-    audacity
     tree
     stow
     pavucontrol
-    tmux
     python3
     inotify-tools
     lhasa
@@ -63,7 +61,6 @@ in
     unar
     rpm
     p7zip
-    freetube
     zathura
     gnome-themes-extra
     adwaita-qt
@@ -84,7 +81,6 @@ in
     starship
     zoxide
     gnome-disk-utility
-    pkgs-unstable.appflowy
     rustc
     cargo
     gcc
@@ -123,10 +119,7 @@ in
     quickemu
     virt-viewer
     pipe-viewer
-    monophony
     wtype
-    telegram-desktop
-    super-productivity
     materialgram
     vlc
     pueue
@@ -137,10 +130,8 @@ in
     google-cursor
     nautilus
     brave
-    onlyoffice-desktopeditors
     corefonts
   vista-fonts
-  libreoffice
 
     # --- CUSTOM SCRIPTS (LIVE EDITING ENABLED) ---
     (writeShellScriptBin "auto-consume" ''

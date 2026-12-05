@@ -32,16 +32,20 @@
   ];
 
   # 5. NETWORKING & TIME
-  networking.networkmanager = {
-    enable = true;
-    wifi.backend = "iwd";
-  };
-  boot.extraModprobeConfig = ''
-  	options iwlwifi power_save=0
-	options iwlmvm power_scheme=1
-	'';
-  time.timeZone = "Asia/Kolkata";
-  networking.hostName = "thinkpad";
+networking.networkmanager = {
+  enable = true;
+  wifi.backend = "wpa_supplicant"; # Changed from iwd
+  wifi.powersave = false;          # Prevent NM from sleeping the card
+  wifi.macAddress = "preserve";    # Prevent the hotspot from rejecting randomized MACs
+};
+
+boot.extraModprobeConfig = ''
+  options iwlwifi power_save=0
+  options iwlmvm power_scheme=1
+'';
+
+time.timeZone = "Asia/Kolkata";
+networking.hostName = "thinkpad";
 
   # 6. SYSTEM PACKAGES
   environment.systemPackages = with pkgs; [
